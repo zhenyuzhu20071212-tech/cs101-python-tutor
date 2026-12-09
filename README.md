@@ -28,3 +28,8 @@ An interactive tutoring site for a university "Introduction to Computer Science"
 ## Why I built it
 
 My friend's school network makes it hard to reach many learning platforms, so I built a single self-contained site he can open anywhere. The next step is turning it from a static exercise bank into a real AI tutor that can explain mistakes, not just mark them wrong.
+
+
+## Tests & judge demo
+
+Run `python3 -m unittest test_exercises -v` — 10 exercises with stdout-capture tests mirroring the site's judge. `judge_demo.py` is a minimal stdin/stdout judge (AC/WA/TLE/RE verdicts) with a built-in demo.
